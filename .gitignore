@@ -1,0 +1,9 @@
+node_modules
+dist
+.env
+uploads/avatars/*
+uploads/rooms/*
+!uploads/avatars/.gitkeep
+!uploads/rooms/.gitkeep
+*.log
+.DS_Store
